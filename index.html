@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐶🐱 Serotonin Pet Generator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="emoji">🐶🐱</span>
+                Serotonin Pet Generator
+                <span class="emoji">🌈</span>
+            </h1>
+            <p class="subtitle">Instant happiness, one click away ✨</p>
+        </header>
+
+        <main class="main">
+            <div class="pet-container" id="petContainer">
+                <div class="welcome-message" id="welcomeMessage">
+                    <div class="welcome-icon">💖</div>
+                    <h2>Ready for some serotonin?</h2>
+                    <p>Click the button below to meet your new furry friend!</p>
+                </div>
+                
+                <div class="pet-card" id="petCard" style="display: none;">
+                    <div class="pet-image-container">
+                        <img id="petImage" src="" alt="Adorable pet" class="pet-image">
+                        <div class="loading-spinner" id="loadingSpinner">
+                            <div class="spinner"></div>
+                        </div>
+                    </div>
+                    <div class="pet-info">
+                        <h3 id="petName" class="pet-name"></h3>
+                        <span id="petType" class="pet-type"></span>
+                        <div class="serotonin-meter">
+                            <span class="meter-label">Serotonin Level:</span>
+                            <div class="meter-bar">
+                                <div class="meter-fill" id="serotoninFill"></div>
+                            </div>
+                            <span class="meter-value">💖 100%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-container">
+                <button class="serotonin-button" id="serotoninButton">
+                    <span class="button-text">Give me serotonin</span>
+                    <span class="button-icon">💖</span>
+                </button>
+                
+                <div class="stats" id="stats" style="display: none;">
+                    <div class="stat-item">
+                        <span class="stat-number" id="petCount">0</span>
+                        <span class="stat-label">Pets Met</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="serotoninGenerated">0</span>
+                        <span class="stat-label">Serotonin Generated</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Made with 💜 for instant happiness</p>
+            <div class="api-credits">
+                Powered by <a href="https://dog.ceo/dog-api/" target="_blank">Dog CEO API</a> & 
+                <a href="https://thecatapi.com/" target="_blank">The Cat API</a>
+            </div>
+        </footer>
+    </div>
+
+    <div class="floating-hearts" id="floatingHearts"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
